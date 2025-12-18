@@ -1,0 +1,97 @@
+﻿var loadingPath = "Images/loading.gif";
+var refresh = false;
+
+function AutoLoadPainel()
+{
+    LoadPainel(refresh);        
+    setTimeout("AutoLoadPainel()", 180000);
+}
+
+function LoadPainel(executarConsulta = false) {
+    var aeroporto = $("#ddlAeroporto :selected").map((_, e) => e.value).get();    
+    var plataforma = getElement("ddlPlataforma").value;    
+    var statusVoo = getElement("ddlStatusVoo").value;    
+    
+    var postData = "operacao=LoadData&aeroporto=" + aeroporto + "&plataforma=" + plataforma + "&status=" + statusVoo;    
+    var url = "InformativoPlataformaService.aspx";              
+
+    executarConsulta = executarConsulta || (aeroporto && aeroporto.length > 0);
+    var handleSuccess = function (o) {
+        if (o.responseText !== undefined) {
+            ShowLoading(getElement("divPainel"), loadingPath, false);
+            CreatePainel(o.responseText);                        
+        }
+    };
+
+    var handleFailure = function (o) {
+        defaultHandleFailure(o);        
+        ShowLoading(getElement("divPainel"), loadingPath, false);
+    };
+
+    var callback =
+    {
+        success: handleSuccess,
+        failure: handleFailure,
+        argument: ['foo', 'bar']
+    };
+
+    if (executarConsulta) {
+        ShowLoading(getElement("divPainel"), loadingPath, true);
+        StartAjaxRequest(undefined, postData, url, "", callback);
+        refresh = executarConsulta;
+    }
+  
+}
+
+function CreatePainel(content)
+{
+    var painel = getElement("divPainel");    
+    painel.innerHTML = content;
+}
+
+function LoadPaxList(imgControl, numeroVoo) {
+    if (imgControl.backup == "opened")
+    {
+        var tr = getElement("tr" + numeroVoo);
+        tr.className = "hideDetalhes";
+        imgControl.backup = "closed"
+    }
+    else
+    {
+        var tr = getElement("tr" + numeroVoo);
+        var cell = getElement("td" + numeroVoo);
+        tr.className = "showDetalhes";
+        imgControl.backup = "opened";
+
+        var postData = "operacao=LoadPaxList&codigoVoo=" + numeroVoo;        
+        var url = "InformativoPlataformaService.aspx";
+
+        var handleSuccess = function (o) {
+            if (o.responseText !== undefined) {
+                ShowLoading(cell, loadingPath, false);
+                ShowDetalhes(cell, o.responseText);
+            }
+        };
+
+        var handleFailure = function (o) {
+            defaultHandleFailure(o);
+            ShowLoading(cell, loadingPath, false);
+        };
+
+        var callback =
+        {
+            success: handleSuccess,
+            failure: handleFailure,
+            argument: ['foo', 'bar']
+        };
+
+        ShowLoading(cell, loadingPath, true);
+        StartAjaxRequest(undefined, postData, url, "", callback);
+        refresh = false;
+    }            
+}
+
+function ShowDetalhes(el, content)
+{
+    el.innerHTML = content;
+}

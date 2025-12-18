@@ -1,0 +1,135 @@
+﻿.painel td .subTitleDetails
+{
+    background-color: #DDD;
+    padding-left: 5px;
+    text-align: left;
+    color: #006092;
+    font-weight: bold;
+    vertical-align: middle;
+    height: 30px;
+}
+
+.painel td .numeroRtDetails
+{
+    width: 120px;    
+    text-align: left;
+    border-right: 2px solid #777;
+    padding-left: 5px;
+    vertical-align: middle;
+}
+
+.painel td .nomeDetails
+{
+    width: 260px;
+    text-align: left;
+    border-right: 2px solid #777;
+    padding-left: 5px;
+    vertical-align: middle;
+}
+
+.painel td .empresaDetails
+{
+    width: 303px;
+    text-align: left;
+    border-right: 2px solid #777;
+    padding-left: 5px;
+    vertical-align: middle;
+}
+
+.painel td .lotacaoDetails
+{
+    width: 281px;
+    text-align: left;
+    border-right: 2px solid #777;
+    padding-left: 5px;
+    vertical-align: middle;
+}
+
+.painel td .origemDetails
+{
+    width: 76px;
+    text-align:center;
+    border-right: 2px solid #777;
+    vertical-align: middle;
+}
+
+.painel td .destinoDetails
+{
+    width: 68px;
+    text-align:center;
+    vertical-align: middle;
+}
+
+
+/*Título*/
+.painel tr .rowDetailsTitle
+{    
+    height: 30px;
+    color: #FFF;
+    font-weight: bold;    
+    background-color: #A8B0B8;    
+}
+
+.painel tr .subTitleClaro
+{
+    background-color: #FFF;
+    height: 30px;
+}
+
+.painel tr .subTitleEscuro
+{
+    background-color: #EFEFEF;
+    height: 30px;
+}
+
+.painel td .numeroRtDetailsTitle
+{
+    width: 120px;    
+    text-align: left;
+    border-right: 2px solid #FFF;
+    padding-left: 5px;     
+    vertical-align: middle;   
+}
+
+.painel td .nomeDetailsTitle
+{
+    width: 260px;
+    text-align: left;
+    border-right: 2px solid #FFF;
+    padding-left: 5px;
+    vertical-align: middle;
+}
+
+.painel td .empresaDetailsTitle
+{
+    width: 303px;
+    text-align: left;
+    border-right: 2px solid #FFF;
+    padding-left: 5px;
+    vertical-align: middle;
+}
+
+.painel td .lotacaoDetailsTitle
+{
+    width: 281px;
+    text-align: left;
+    border-right: 2px solid #FFF;
+    padding-left: 5px;
+    vertical-align: middle;
+}
+
+.painel td .origemDetailsTitle
+{
+    width: 76px;
+    text-align:center;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.painel td .destinoDetailsTitle
+{
+    width: 68px;
+    text-align:center;
+    vertical-align: middle;
+}
+

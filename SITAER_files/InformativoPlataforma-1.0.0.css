@@ -1,0 +1,407 @@
+﻿/*Início Filtros*/
+.informativoFilter
+{    
+    width: 100%; 
+    height: 65px;
+}
+
+.informativoFilter .itemFilter
+{    
+    height: 100%;
+    vertical-align:middle;
+    padding: 0px 5px 0px 5px;
+    font-weight: bold;
+}
+
+.informativoFilter .itemFilter .searchButton
+{    
+    float: left;
+    height: 24px;
+    width: 80px;    
+}
+
+.informativoFilter .itemFilter .dropDown
+{
+    width: 225px;
+}
+
+#divPainel
+{
+    
+}
+/*Fim Filtros*/
+
+/*Início Barra de títulos*/
+
+.title
+{
+    background-color: #006092;    
+    text-align:left;
+    font-weight: bold;    
+    color: #FFFFFF;
+    height: 30px;
+}
+
+.empresaTitle
+{
+    width: 156px;        
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.rotaTitle
+{
+    width: 135px;        
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.statusTitle
+{
+    width: 145px;        
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.horarioOriginalTitle
+{
+    width: 102px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.previsaoDecolagemTitle
+{
+    width: 102px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.decolagemTitle
+{
+    width: 102px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}  
+
+.previsaoRetornoTitle
+{
+    width: 102px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.observacaoTitle
+{
+    width: 224px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.observacaoTitleSemPax
+{
+    width: 280px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+         
+.paxTitle
+{
+    width: 56px;
+    vertical-align: middle;    
+}            
+
+/*Fim Barra de títulos*/
+
+
+/*Início Painel*/
+.imageEmpresa
+{
+    width: 51px;
+    height: 26px;   
+}
+
+.imagePax
+{
+    cursor: pointer;
+}
+
+.painel td
+{       
+    font-family:Times New Roman;
+    font-style:normal;
+    font-size:small;
+    text-align:center;
+}
+
+.painel
+{
+    width: 100%;
+    border-spacing: 0px;
+    table-layout:fixed;
+}
+
+.tableVoo
+{    
+    /*width: 100%;*/
+    position:relative;    
+    margin-top: 10px;     
+    border: 1px solid #CCC;
+}
+
+.tableVoo td.empresa 
+{
+    margin:5px;
+    width: 65px;   
+    vertical-align: middle;     
+}
+
+.tableVoo td.numerovoo 
+{
+    width: 90px; 
+    vertical-align: middle; 
+    border-right: 2px solid #FFF;  
+    font-size:medium;
+    font-weight:bolder;
+}
+
+.tableVoo td.rota
+{    
+    width:130px;
+    text-align: center;    
+    padding-left: 5px;
+    font-size:small;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;  
+}
+
+.tableVoo td.status
+{    
+    width:145px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;  
+}
+
+.tableVoo td.horariooriginal
+{
+    width:101px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.previsaodecolagem
+{
+    width:102px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.decolagem
+{
+    width:102px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.previsaoretorno
+{
+    width:102px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.linkPax
+{
+    width: 30px;
+    vertical-align: middle;
+}
+
+td.observacao
+{
+    width: 219px;
+    /*width: 350px;*/
+    font-size: small;  
+    text-align: left;
+    padding-left: 5px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+td.observacaoSemPax
+{
+    width: 275px;
+    /*width: 350px;*/
+    font-size: small;  
+    text-align: left;
+    padding-left: 5px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.pax 
+{
+    margin:5px;
+    width: 55px;   
+    vertical-align: middle;
+}
+
+.tableVoo tr.claro 
+{
+    background-color:#E1E1E1;    
+    height: 45px;    
+}  
+
+.tableVoo tr.escuro 
+{
+    background-color:#DEE3E7;
+    height: 45px;
+}
+
+
+/*Início Empresa*/
+.tableNumeroVoo
+{
+    width: 90px;       
+    table-layout:auto;    
+    border: 0px;
+    text-align: center;
+}
+
+.tableNumeroVoo td
+{
+   border: 0px;   
+   text-align: center;
+}
+
+.tableNumeroVoo td.numeroVooDetalhe
+{
+   border: 0px;    
+   font-weight: bold;     
+   font-size: medium;   
+   text-align: center;
+}
+
+.tableNumeroVoo td.prefixoAeronave
+{
+   border: 0px;   
+   font-weight: bold;   
+   font-size: small;
+   text-align: center;
+}
+/*Fim Empresa*/
+
+/*Fim Painel*/
+
+/*Início Detalhes Pax*/
+.hideDetalhes
+{
+    display: none;
+}
+
+.showDetalhes
+{
+    
+}
+
+.rowDetalhes
+{    
+    align-content: center;
+    grid-row-span: 10;
+    width: 100%;    
+}
+/*Fim Detalhes Pax*/
+
+/*Início Barra de títulos*/
+.modeloTitle {
+    width: 105px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.newStatusTitle {
+    width: 140px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.newDecolagemTitle {
+    width: 92px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.newPrevisaoRetornoTitle {
+    width: 92px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.newObservacaoTitle {
+    width: 256px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.newObservacaoTitleSemPax {
+    width: 302px;
+    border-right: 2px solid #FFF;
+    vertical-align: middle;
+}
+
+.newPaxTitle {
+    width: 46px;
+    vertical-align: middle;
+}
+/*Fim Barra de títulos*/
+
+
+/*Início Painel*/
+.tableVoo td.modelo {
+    width: 105px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.newStatus {
+    width: 140px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.newDecolagem {
+    width: 92px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.newPrevisaoretorno {
+    width: 92px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+td.newObservacao {
+    width: 251px;
+    /*width: 350px;*/
+    font-size: small;
+    text-align: left;
+    padding-left: 5px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+td.newObservacaoSemPax {
+    width: 296px;
+    font-size: small;
+    text-align: left;
+    padding-left: 5px;
+    vertical-align: middle;
+    border-right: 2px solid #FFF;
+}
+
+.tableVoo td.newPax {
+    margin: 5px;
+    width: 45px;
+    vertical-align: middle;
+}
+/*Fim Painel*/

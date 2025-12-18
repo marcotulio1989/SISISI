@@ -1,0 +1,127 @@
+﻿table.relativePosition
+{    
+    position: relative;    
+}
+
+#header h2.custom 
+{
+    width: 53%;
+    left: 0px;
+}
+
+fieldset
+{
+    border: 1px solid #CCC;
+    margin: 8px 0px 8px 0px;
+}
+
+legend
+{
+    color: #000;
+    background-color: #CCC;
+    margin: 5px;   
+}
+
+img.noAccess
+{
+    
+}
+
+div.noAccess
+{
+    color: #F00;
+    width: 100%;
+    text-align: center;  
+}
+
+div.buttonBar
+{
+    display: block;    
+    height: 36px;
+    margin: 10px;
+}
+
+div.status
+{
+    background-image: url("../../Images/bar_bg.png");
+    background-repeat: repeat-x;  
+    text-align: left;    
+    font-weight: bold; 
+    height: 25px;    
+}
+
+div.statusSuccess
+{
+    position: relative;
+    color: #080;
+    background-color: #DDD;
+    padding-top: 5px;
+    height: 20px;
+    top: 5px;
+}
+
+div.statusInfo
+{
+    position: relative;
+    color: #006;
+    background-color: #DDD;
+    padding-top: 5px;
+    height: 20px;
+    top: 5px;
+}
+
+div.statusFailure
+{
+    position: relative;
+    color: #F00;
+    background-color: #DDD;
+    padding-top: 5px;
+    height: 20px;
+    top: 5px;
+}
+
+span.middle
+{
+    vertical-align: middle;
+    margin-bottom: 2px;    
+}
+
+td.middle
+{
+    vertical-align: middle;   
+}
+
+td.smallField
+{
+    width: 10%;   
+}
+
+td.mediumField
+{
+    width: 15%;
+}
+
+td.xmediumField
+{
+    width: 20%;
+}
+
+td.xxmediumField
+{
+    width: 25%;
+}
+
+td.largeField
+{
+   width: 60%;
+}
+
+td.xxxlargeField
+{
+    width: 90%;
+}
+
+td.boldField
+{
+    font-weight: bold;   
+}
